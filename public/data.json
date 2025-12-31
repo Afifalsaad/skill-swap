@@ -1,0 +1,74 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Acoustic guitar classes for complete beginners.",
+    "image": "https://i.ibb.co.com/8gdQvfN4/Guiter-Learning.jpg",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Conversational Spanish Course",
+    "providerName": "Maria Gonzalez",
+    "providerEmail": "maria@skillswap.com",
+    "price": 15,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Learn to speak Spanish confidently with interactive lessons.",
+    "image": "https://i.ibb.co.com/fYr9BM24/spanish.jpg",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Frontend Web Development Basics",
+    "providerName": "David Chen",
+    "providerEmail": "david@skillswap.com",
+    "price": 30,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Learn HTML, CSS, and JavaScript from scratch with real projects.",
+    "image": "https://i.ibb.co.com/9krnBs1D/spanish-language.jpg",
+    "category": "Programming"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Yoga for Stress Relief",
+    "providerName": "Priya Sharma",
+    "providerEmail": "priya@skillswap.com",
+    "price": 18,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Gentle yoga sessions focused on relaxation and mindfulness.",
+    "image": "https://i.ibb.co.com/Y4xfMDh3/yoga.jpg",
+    "category": "Wellness"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Basic Photography Workshop",
+    "providerName": "Tom Anderson",
+    "providerEmail": "tom@skillswap.com",
+    "price": 25,
+    "rating": 4.5,
+    "slotsAvailable": 2,
+    "description": "Learn how to capture stunning photos using your DSLR or phone camera.",
+    "image": "https://i.ibb.co.com/ycv3qFYH/photography.jpg",
+    "category": "Art"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Home Cooking for Beginners",
+    "providerName": "Sophie Lee",
+    "providerEmail": "sophie@skillswap.com",
+    "price": 12,
+    "rating": 4.9,
+    "slotsAvailable": 8,
+    "description": "Fun and easy recipes to start your home cooking journey.",
+    "image": "https://i.ibb.co.com/zHbv1JQN/cooking.jpg",
+    "category": "Cooking"
+  }
+]

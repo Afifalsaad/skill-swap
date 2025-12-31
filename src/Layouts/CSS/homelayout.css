@@ -1,0 +1,20 @@
+.loader {
+    width: 50px;
+    height: 50px;
+    position: relative;
+}
+
+.loader::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 4.166666666666667px solid #4ecdc4;
+    border-color: #4ecdc4 transparent #4ecdc4 transparent;
+    animation: spin 1.2s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
